@@ -1,0 +1,204 @@
+[
+    {
+        "date": "2026-04-02",
+        "sessionNumber": 1,
+        "driver": {
+            "name": "Sarah Johnson",
+            "paid": true
+        },
+        "riders": [
+            {
+                "name": "Emma Wilson",
+                "paid": true
+            },
+            {
+                "name": "Lily Brown",
+                "paid": false
+            },
+            {
+                "name": "Sophie Davis",
+                "paid": true
+            },
+            {
+                "name": null,
+                "paid": null
+            }
+        ]
+    },
+    {
+        "date": "2026-04-06",
+        "sessionNumber": 2,
+        "driver": {
+            "name": "Tom Anderson",
+            "paid": true
+        },
+        "riders": [
+            {
+                "name": "Olivia Smith",
+                "paid": true
+            },
+            {
+                "name": "Ava Taylor",
+                "paid": true
+            },
+            {
+                "name": null,
+                "paid": null
+            },
+            {
+                "name": null,
+                "paid": null
+            }
+        ]
+    },
+    {
+        "date": "2026-04-09",
+        "sessionNumber": 3,
+        "driver": null,
+        "riders": [
+            {
+                "name": "Ivy Martinez",
+                "paid": false
+            },
+            {
+                "name": "Grace White",
+                "paid": true
+            },
+            {
+                "name": null,
+                "paid": null
+            },
+            {
+                "name": null,
+                "paid": null
+            }
+        ]
+    },
+    {
+        "date": "2026-04-13",
+        "sessionNumber": 4,
+        "driver": {
+            "name": "James Wilson",
+            "paid": true
+        },
+        "riders": [
+            {
+                "name": "Hannah Moore",
+                "paid": true
+            },
+            {
+                "name": "Charlotte Lee",
+                "paid": false
+            },
+            {
+                "name": "Mia Anderson",
+                "paid": true
+            },
+            {
+                "name": "Ella Jackson",
+                "paid": true
+            }
+        ]
+    },
+    {
+        "date": "2026-04-16",
+        "sessionNumber": 5,
+        "driver": {
+            "name": "Michael Brown",
+            "paid": true
+        },
+        "riders": [
+            {
+                "name": "Scarlett Young",
+                "paid": true
+            },
+            {
+                "name": "Natalie Harris",
+                "paid": true
+            },
+            {
+                "name": null,
+                "paid": null
+            },
+            {
+                "name": null,
+                "paid": null
+            }
+        ]
+    },
+    {
+        "date": "2026-04-20",
+        "sessionNumber": 6,
+        "driver": null,
+        "riders": [
+            {
+                "name": "Riley Perez",
+                "paid": true
+            },
+            {
+                "name": "Zoe Garcia",
+                "paid": false
+            },
+            {
+                "name": null,
+                "paid": null
+            },
+            {
+                "name": null,
+                "paid": null
+            }
+        ]
+    },
+    {
+        "date": "2026-04-23",
+        "sessionNumber": 7,
+        "driver": {
+            "name": "David Miller",
+            "paid": true
+        },
+        "riders": [
+            {
+                "name": "Lucy Davis",
+                "paid": true
+            },
+            {
+                "name": "Stella Rodriguez",
+                "paid": true
+            },
+            {
+                "name": "Violet Martin",
+                "paid": false
+            },
+            {
+                "name": null,
+                "paid": null
+            }
+        ]
+    },
+    {
+        "date": "2026-04-27",
+        "sessionNumber": 8,
+        "driver": {
+            "name": "Christopher Taylor",
+            "paid": false
+        },
+        "riders": [
+            {
+                "name": "Audrey Thomas",
+                "paid": true
+            },
+            {
+                "name": null,
+                "paid": null
+            },
+            {
+                "name": null,
+                "paid": null
+            },
+            {
+                "name": null,
+                "paid": null
+            }
+        ]
+    }
+]
